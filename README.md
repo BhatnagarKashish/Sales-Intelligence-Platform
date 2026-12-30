@@ -2,9 +2,9 @@
 
 # Sales Intelligence Platform
 
-**Project** · One place for every lead, with a nudge on what to do next
+**Capstone project** · A prototype that brings leads into one view and suggests what to do next
 
-> **In one line:** Founder-led sales teams lose deals not from a lack of leads but from a lack of memory. This platform captures leads from every channel and tells the right person when to act.
+> **In one line:** Founder-led sales teams lose deals not from a lack of leads but from a lack of memory. This prototype brings leads from email, meeting notes and CRM data into one view and flags which ones need follow-up.
 
 **[Open the live dashboard](https://code-basics-capstone-project.vercel.app/)**
 
